@@ -54,9 +54,11 @@ export default function Page() {
         </div>
 
         <div className="sublabel" style={{ marginTop: "clamp(30px,4vh,48px)" }}>Brand &amp; Design</div>
-        <div className="bd-masonry">
+        <div className="wgrid">
           {brand.map((src, i) => (
-            <img src={src} alt={`Brand and design work ${i + 1}`} key={src} loading="lazy" />
+            <div className="tile" key={src}>
+              <img src={src} alt={`Brand and design work ${i + 1}`} loading="lazy" />
+            </div>
           ))}
         </div>
 
